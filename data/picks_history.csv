@@ -24324,7 +24324,7 @@ date,symbol,rank,top10,score,categoria,azionabile,price,fv,sconto,conf,sector,cm
 2026-12-31,XPO,243,False,32.5,PAC,True,186.66,116.81,-59.8,Bassa,Industrials,0.077,19.6,RISK-OFF
 2026-12-31,PWR,244,False,32.5,ATTESA,False,659.3,369.29,-78.53,Bassa,Industrials,-0.017,16.4,RISK-OFF
 2026-12-31,SARO,245,False,32.4,ATTESA,False,27.68,30.89,10.41,Media,Industrials,-0.029,19.7,RISK-OFF
-2026-12-31,HUBB,246,False,32.4,ATTESA,False,428.6,392.06,-9.32,Bassa,Industrials,0.038,23.5,RISK-OFF
+2026-12-31,HUBB,246,False,32.4,ATTESA,False,428.6,392.06,-9.32,Bassa,Industrials,0.037,23.5,RISK-OFF
 2026-12-31,VICR,247,False,32.3,ATTESA,False,122.43,194.24,36.97,Bassa,Technology,-0.03,68.0,RISK-OFF
 2026-12-31,ALGN,248,False,32.3,ATTESA,False,142.63,184.79,22.81,Bassa,Healthcare,-0.088,28.8,RISK-OFF
 2026-12-31,ELF,249,False,32.2,BREVE/MEDIO,True,95.95,78.78,-21.79,Media,Consumer Defensive,-0.098,25.2,RISK-OFF
